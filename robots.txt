@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darkpastry.pages.dev/sitemap.xml
