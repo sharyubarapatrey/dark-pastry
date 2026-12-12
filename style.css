@@ -1,0 +1,17 @@
+:root{color-scheme:dark;--ink:#090809;--paper:#fff6fb;--rose:#ff36ae}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font:1.05rem/1.55 "DM Sans",Arial,sans-serif}a{color:inherit;text-underline-offset:.25em}header,footer{display:flex;align-items:center;justify-content:space-between;padding:1rem 6vw}nav{display:flex;gap:1.45rem}nav a,.mark{text-decoration:none}a:hover{text-decoration:underline}.mark,h1,h2,footer strong{font-family:"Baskervville",Georgia,serif}.mark{font:bold italic 2.75rem/1 Georgia,serif}.hero,.series{display:grid;grid-template-columns:1fr 1fr}.hero{background:var(--ink);color:var(--paper)}.hero img{width:100%;height:100%;min-height:0;object-fit:cover}.intro{padding:clamp(2rem,5vw,6rem) 6vw}.by{font-size:.9rem;letter-spacing:.065em}.deck,.series p{max-width:35ch}h1,h2{font-weight:400;letter-spacing:-.065em;line-height:.88}h1{font-size:clamp(5.5rem,10vw,11rem);margin:2rem 0}h1 i{color:var(--rose)}.button{display:inline-block;margin:1rem 0;padding:.65rem 1.1rem;background:var(--rose);color:var(--ink);text-decoration:none}.series{background:var(--rose);color:var(--ink);padding:4rem 6vw;align-items:center;gap:5vw}h2{font-size:clamp(3.1rem,5vw,6rem);margin:1rem 0}.links a{padding:1rem 0;border-bottom:1px solid;display:flex;justify-content:space-between;text-decoration:none}.links a:hover{text-decoration:underline}footer{border-top:1px solid}footer strong{font-size:1.5rem}@media(max-width:700px){.hero,.series{grid-template-columns:1fr}.hero img{height:17rem}.series{padding:2rem 6vw}nav{gap:1rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+header{border-bottom:1px solid var(--rose)}.mark,footer strong,.hero .by{color:var(--rose)}h1 i{text-shadow:0 0 .22em #ff36ae45}.button{font-weight:700}.button:hover{background:#ff84cc}footer{border-color:var(--rose)}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.menus{padding:clamp(2.5rem,6vw,6rem) 6vw}.menus h2{margin-bottom:2rem}.menus .by,.menus summary{color:var(--rose)}.menus details{border-top:1px solid #694353}.menus summary{cursor:pointer;font-size:1.3rem;font-weight:650;padding:1rem 0}.menus dl{margin:0 0 2rem;max-width:55rem}.menus dt{font:1.45rem/1.2 Georgia,serif;margin:1.3rem 0 .35rem}.menus dd{margin:0;max-width:70ch}.seasons{background:#24121b}
+h1 small{display:block;margin-top:1.1rem;font:600 clamp(1.15rem,2.2vw,2rem)/1.2 Arial,sans-serif;letter-spacing:.015em;color:var(--rose)}
+.pastry-photo{background:var(--rose);overflow:hidden}.pastry-photo img{display:block;filter:grayscale(1) contrast(1.13);mix-blend-mode:multiply}
+.by{font-weight:650}.seasons{background:var(--ink);border-top:1px solid var(--rose)}.menus details{border-color:color-mix(in srgb,var(--rose) 45%,var(--ink))}.menus details[open] summary{text-decoration:underline;text-underline-offset:.28em}.series .by{color:var(--ink)}
+@media(max-width:420px){header,footer{padding-inline:4vw}nav{gap:.75rem;font-size:.94rem}}
+
+:root{--lavender:#d5afff;--plum:#281335}
+.hero .by,.menus .by,footer nav a{color:var(--lavender)}
+.pastry-photo{background:linear-gradient(145deg,var(--lavender),#c276e9 42%,var(--rose) 90%)}
+.seasons{background:var(--plum);border-color:var(--lavender)}
+.seasons summary{color:var(--lavender)}
+.seasons details{border-color:#825895}
+.series{background:var(--lavender)}
+.button:hover{background:var(--lavender)}
